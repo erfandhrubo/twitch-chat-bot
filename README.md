@@ -47,7 +47,7 @@ It runs from your own channel account.
    the client type to **Confidential**, and the category to **Chat Bot**.
 2. **Get the code** and install:
    ```bash
-   git clone https://github.com/YOUR-USERNAME/twitch-chat-bot.git
+   git clone https://github.com/erfandhrubo/twitch-chat-bot.git
    cd twitch-chat-bot
    npm install
    ```
