@@ -1,0 +1,32 @@
+{
+  "name": "twitch-chat-bot",
+  "version": "1.0.0",
+  "description": "A self-learning Twitch chat bot with moderation, points, ranks, games, a web dashboard and an AI that learns from chat. No API key needed.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "twitch",
+    "twitch-bot",
+    "chatbot",
+    "chat-bot",
+    "nodejs",
+    "twurple",
+    "streamer",
+    "moderation",
+    "self-learning",
+    "dashboard"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node bot.js",
+    "auth": "node auth.js",
+    "check": "node --check bot.js && node --check auth.js && node --check env.js && node --check features.js && node --check extras.js && node --check ai.js && node --check brain.js && node --check dashboard.js"
+  },
+  "dependencies": {
+    "@twurple/api": "^7.0.0",
+    "@twurple/auth": "^7.0.0",
+    "@twurple/chat": "^7.0.0"
+  }
+}
