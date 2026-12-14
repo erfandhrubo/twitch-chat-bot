@@ -163,7 +163,7 @@ const snapshot = (ai, brain) => ({
 export function startDashboard({ features, handlers, ai, brain, say, channelName }) {
   const chain = handlers ?? [features];
   if (!PASSWORD) {
-    console.log('Dashboard is off. Set PASSWORD at the top of dashboard.js to turn it on.');
+    console.log('Dashboard is off. Add DASHBOARD_PASSWORD=your_password to your .env file to turn it on.');
     return;
   }
   // Dashboard actions run as the broadcaster, so every mod command works from here

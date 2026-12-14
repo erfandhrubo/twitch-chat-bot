@@ -124,5 +124,11 @@ answers). Keep both when you update the files. Both, plus `tokens.json` and `.en
 This project is not affiliated with or endorsed by Twitch. You are responsible for following the Twitch Terms of Service
 and Developer Agreement, and any rules of the places you host it.
 
+## Help and support
+- **Hosting guide:** [HOSTING.md](HOSTING.md) covers your own computer, a VPS, hosting panels, the dashboard, updating and backups.
+- **Problems:** [TROUBLESHOOTING.md](TROUBLESHOOTING.md) lists common errors and how to fix them.
+- **Questions or ideas:** join the Discord server: <https://discord.gg/ybmQtdPsYT>
+- **Bugs:** open an issue on GitHub and include your Node version and the exact console error. Never include secrets.
+
 ## License
 MIT, see [LICENSE](LICENSE).
